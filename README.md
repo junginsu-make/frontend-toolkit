@@ -1,18 +1,18 @@
 # 🧰 frontend-toolkit
 
 > **Claude Code / Codex 전용 프론트엔드 레퍼런스 허브**
-> > 이 저장소 URL 하나만 AI에게 제공하면, 아래 11개 레포지토리의 내용을 참고해서 시스템을 구현할 수 있습니다.
+> > 이 저장소 URL 하나만 AI에게 제공하면, 아래 12개 레포지토리의 내용을 참고해서 시스템을 구현할 수 있습니다.
 > >
 > > ---
 > >
 > > ## 📌 이 저장소의 목적
 > >
-> > `junginsu-make` 계정에 fork된 11개의 프론트엔드 핵심 라이브러리/템플릿을 한 곳에서 관리합니다.
+> > `junginsu-make` 계정에 fork된 11개 + 원본 1개, 총 12개의 프론트엔드 핵심 라이브러리/템플릿을 한 곳에서 관리합니다.
 > > Claude Code 또는 Codex에게 이 README URL을 제공하면, 각 레포지토리의 역할과 GitHub URL을 파악하고 필요한 코드를 구현할 수 있습니다.
 > >
 > > ---
 > >
-> > ## 🗂️ 레포지토리 목록 (11개)
+> > ## 🗂️ 레포지토리 목록 (12개)
 > >
 > > ### 🏗️ 템플릿 / 보일러플레이트 (전체 프로젝트 뼈대)
 > >
@@ -75,37 +75,47 @@
 > >        
 > >         - ---
 > >
-> > ### 📊 UI 컴포넌트 (표, 차트, 아이콘, 애니메이션)
+> > ### 📊 UI 컴포넌트 (버튼/카드/다이얼로그, 표, 차트, 아이콘, 애니메이션)
 > >
-> > #### 8. table (TanStack Table)
-> > - **설명**: 데이터 테이블 도구. 엑셀처럼 생긴 표(테이블)를 만들 때 사용. 정렬, 필터, 페이지 나누기 등이 모두 포함. shadcn-ui의 기본 테이블 도구.
-> > - - **GitHub URL**: https://github.com/junginsu-make/table
-> >   - - **언어**: TypeScript
-> >     - - **라이선스**: MIT
-> >       - - **사용 예시**: 대용량 데이터 정렬/필터링/페이지네이션이 있는 관리자 테이블
-> >        
-> >         - #### 9. recharts
-> >         - - **설명**: 차트/그래프 도구. 막대 그래프, 선 그래프, 원형 차트 등을 만들 수 있음. shadcn-ui 대시보드 템플릿도 이 도구를 기본으로 사용.
-> >           - - **GitHub URL**: https://github.com/junginsu-make/recharts
-> >             - - **언어**: TypeScript
-> >               - - **라이선스**: MIT
-> >                 - - **사용 예시**: `<LineChart data={data}><Line dataKey="value" /></LineChart>`
-> >                  
-> >                   - #### 10. lucide-icons
-> >                   - - **설명**: 아이콘 모음. 버튼 옆에 붙이는 작은 그림(아이콘)들. shadcn-ui가 기본으로 사용. 쓰레기통, 설정 톱니바퀴, 화살표 등 수천 개의 아이콘.
-> >                     - - **GitHub URL**: https://github.com/junginsu-make/lucide-icons
-> >                       - - **언어**: TypeScript
-> >                         - - **라이선스**: ISC
-> >                           - - **사용 예시**: `import { Trash2, Settings, ArrowRight } from 'lucide-react'`
-> >                            
-> >                             - #### 11. motion (Framer Motion)
-> >                             - - **설명**: 애니메이션 도구. 버튼을 누르면 스르륵 나타나거나, 화면이 부드럽게 전환되는 움직임 효과를 쉽게 넣을 수 있음.
-> >                               - - **GitHub URL**: https://github.com/junginsu-make/motion
-> >                                 - - **언어**: TypeScript
-> >                                   - - **라이선스**: MIT
-> >                                     - - **사용 예시**: `<motion.div animate={{ opacity: 1 }} initial={{ opacity: 0 }}>...</motion.div>`
-> >                                      
-> >                                       - ---
+> > #### 8. shadcn/ui ⭐ (핵심 UI 라이브러리)
+> > - **설명**: 프론트엔드 UI 컴포넌트 라이브러리의 핵심. 버튼, 카드, 다이얼로그, 입력창, 드롭다운 등 아름답고 접근성 높은 컴포넌트를 코드 그대로 복사해서 내 프로젝트에 넣어 쓸 수 있음. 위의 대부분 템플릿들이 이 라이브러리를 기반으로 만들어짐.
+> > - - **GitHub URL**: https://github.com/shadcn-ui/ui
+> >   - - **공식 문서**: https://ui.shadcn.com/docs
+> >     - - **언어**: TypeScript
+> >       - - **라이선스**: MIT
+> >         - - **주요 포함 컴포넌트**: Button, Card, Dialog, Input, Select, Table, Tabs, Toast, Form 등 50개 이상
+> >           - - **특징**: npm 설치가 아닌 소스코드 직접 복사 방식 → 내 프로젝트에 맞게 자유롭게 수정 가능
+> >             - - **사용 예시**: `npx shadcn@latest add button` → Button 컴포넌트가 내 프로젝트 코드로 추가됨
+> >              
+> >               - #### 9. table (TanStack Table)
+> >               - - **설명**: 데이터 테이블 도구. 엑셀처럼 생긴 표(테이블)를 만들 때 사용. 정렬, 필터, 페이지 나누기 등이 모두 포함. shadcn-ui의 기본 테이블 도구.
+> >                 - - **GitHub URL**: https://github.com/junginsu-make/table
+> >                   - - **언어**: TypeScript
+> >                     - - **라이선스**: MIT
+> >                       - - **사용 예시**: 대용량 데이터 정렬/필터링/페이지네이션이 있는 관리자 테이블
+> >                        
+> >                         - #### 10. recharts
+> >                         - - **설명**: 차트/그래프 도구. 막대 그래프, 선 그래프, 원형 차트 등을 만들 수 있음. shadcn-ui 대시보드 템플릿도 이 도구를 기본으로 사용.
+> >                           - - **GitHub URL**: https://github.com/junginsu-make/recharts
+> >                             - - **언어**: TypeScript
+> >                               - - **라이선스**: MIT
+> >                                 - - **사용 예시**: `<LineChart data={data}><Line dataKey="value" /></LineChart>`
+> >                                  
+> >                                   - #### 11. lucide-icons
+> >                                   - - **설명**: 아이콘 모음. 버튼 옆에 붙이는 작은 그림(아이콘)들. shadcn-ui가 기본으로 사용. 쓰레기통, 설정 톱니바퀴, 화살표 등 수천 개의 아이콘.
+> >                                     - - **GitHub URL**: https://github.com/junginsu-make/lucide-icons
+> >                                       - - **언어**: TypeScript
+> >                                         - - **라이선스**: ISC
+> >                                           - - **사용 예시**: `import { Trash2, Settings, ArrowRight } from 'lucide-react'`
+> >                                            
+> >                                             - #### 12. motion (Framer Motion)
+> >                                             - - **설명**: 애니메이션 도구. 버튼을 누르면 스르륵 나타나거나, 화면이 부드럽게 전환되는 움직임 효과를 쉽게 넣을 수 있음.
+> >                                               - - **GitHub URL**: https://github.com/junginsu-make/motion
+> >                                                 - - **언어**: TypeScript
+> >                                                   - - **라이선스**: MIT
+> >                                                     - - **사용 예시**: `<motion.div animate={{ opacity: 1 }} initial={{ opacity: 0 }}>...</motion.div>`
+> >                                                      
+> >                                                       - ---
 > >
 > > ## 🤖 Claude Code / Codex 활용 가이드
 > >
@@ -113,36 +123,38 @@
 > >
 > > ```
 > > 이 GitHub 저장소를 참고해줘:
-> > https://github.com/junginsu-make/frontend-toolkit
-> >
-> > README에 있는 11개 레포지토리를 활용해서 [원하는 기능] 을 구현해줘.
-> > ```
-> >
-> > ### 구현 예시
-> >
-> > | 원하는 것 | 사용할 레포 |
-> > |-----------|------------|
-> > | 관리자 페이지 만들기 | next-shadcn-dashboard-starter + table + recharts |
-> > | 쇼핑몰 만들기 | nextjs-starter-medusa + zustand + query |
-> > | SaaS 서비스 시작하기 | SaaS-Boilerplate |
-> > | 로그인 폼 만들기 | react-hook-form + zustand |
-> > | 데이터 시각화 | recharts + query |
-> > | 랜딩 페이지 만들기 | shadcn-landing-page + motion + lucide-icons |
-> >
-> > ---
-> >
-> > ## 🔗 전체 레포지토리 링크 모음
-> >
-> > | 레포 이름 | URL | 분류 |
-> > |-----------|-----|------|
-> > | SaaS-Boilerplate | https://github.com/junginsu-make/SaaS-Boilerplate | 템플릿 |
-> > | next-shadcn-dashboard-starter | https://github.com/junginsu-make/next-shadcn-dashboard-starter | 템플릿 |
-> > | nextjs-starter-medusa | https://github.com/junginsu-make/nextjs-starter-medusa | 템플릿 |
-> > | shadcn-landing-page | https://github.com/junginsu-make/shadcn-landing-page | 템플릿 |
-> > | zustand | https://github.com/junginsu-make/zustand | 상태관리 |
-> > | query | https://github.com/junginsu-make/query | 데이터패칭 |
-> > | react-hook-form | https://github.com/junginsu-make/react-hook-form | 폼관리 |
-> > | table | https://github.com/junginsu-make/table | UI |
-> > | recharts | https://github.com/junginsu-make/recharts | UI |
-> > | lucide-icons | https://github.com/junginsu-make/lucide-icons | UI |
-> > | motion | https://github.com/junginsu-make/motion | UI |
+https://github.com/junginsu-make/frontend-toolkit
+
+README에 있는 12개 레포지토리를 활용해서 [원하는 기능] 을 구현해줘.
+```
+
+### 구현 예시
+
+| 원하는 것 | 사용할 레포 |
+|-----------|------------|
+| 관리자 페이지 만들기 | next-shadcn-dashboard-starter + shadcn/ui + table + recharts |
+| 쇼핑몰 만들기 | nextjs-starter-medusa + zustand + query |
+| SaaS 서비스 시작하기 | SaaS-Boilerplate |
+| 로그인 폼 만들기 | shadcn/ui + react-hook-form + zustand |
+| 데이터 시각화 | recharts + query |
+| 랜딩 페이지 만들기 | shadcn-landing-page + shadcn/ui + motion + lucide-icons |
+| UI 컴포넌트 추가 | shadcn/ui |
+
+---
+
+## 🔗 전체 레포지토리 링크 모음
+
+| 레포 이름 | URL | 분류 |
+|-----------|-----|------|
+| SaaS-Boilerplate | https://github.com/junginsu-make/SaaS-Boilerplate | 템플릿 |
+| next-shadcn-dashboard-starter | https://github.com/junginsu-make/next-shadcn-dashboard-starter | 템플릿 |
+| nextjs-starter-medusa | https://github.com/junginsu-make/nextjs-starter-medusa | 템플릿 |
+| shadcn-landing-page | https://github.com/junginsu-make/shadcn-landing-page | 템플릿 |
+| zustand | https://github.com/junginsu-make/zustand | 상태관리 |
+| query | https://github.com/junginsu-make/query | 데이터패칭 |
+| react-hook-form | https://github.com/junginsu-make/react-hook-form | 폼관리 |
+| shadcn/ui | https://github.com/shadcn-ui/ui | UI (핵심) |
+| table | https://github.com/junginsu-make/table | UI |
+| recharts | https://github.com/junginsu-make/recharts | UI |
+| lucide-icons | https://github.com/junginsu-make/lucide-icons | UI |
+| motion | https://github.com/junginsu-make/motion | UI |
